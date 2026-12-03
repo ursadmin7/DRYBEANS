@@ -1,0 +1,9 @@
+artifact_location: file:///C:/Users/ysyed/OneDrive/ドキュメント/DRYBEANS/mlruns/226371028084787980
+creation_time: 1796289378533
+effective_trace_archival_retention: null
+experiment_id: '226371028084787980'
+last_update_time: 1796289378533
+lifecycle_stage: active
+name: Dry_Bean_Classification
+trace_location: null
+workspace: default

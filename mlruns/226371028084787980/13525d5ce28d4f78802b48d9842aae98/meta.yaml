@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/ysyed/OneDrive/ドキュメント/DRYBEANS/mlruns/226371028084787980/13525d5ce28d4f78802b48d9842aae98/artifacts
+end_time: 1796289398220
+entry_point_name: ''
+experiment_id: '226371028084787980'
+lifecycle_stage: active
+run_id: 13525d5ce28d4f78802b48d9842aae98
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796289384448
+status: 4
+tags: []
+user_id: ysyed

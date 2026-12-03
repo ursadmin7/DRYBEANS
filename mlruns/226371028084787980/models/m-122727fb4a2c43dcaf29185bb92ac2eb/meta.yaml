@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/ysyed/OneDrive/ドキュメント/DRYBEANS/mlruns/226371028084787980/models/m-122727fb4a2c43dcaf29185bb92ac2eb/artifacts
+creation_timestamp: 1796289385105
+experiment_id: '226371028084787980'
+last_updated_timestamp: 1796289398118
+model_id: m-122727fb4a2c43dcaf29185bb92ac2eb
+model_type: null
+name: model
+source_run_id: 13525d5ce28d4f78802b48d9842aae98
+status: 3
+status_message: null

@@ -1,0 +1,24 @@
+artifact_path: "file:///C:/Users/ysyed/OneDrive/\u30C9\u30AD\u30E5\u30E1\u30F3\u30C8\
+  /DRYBEANS/mlruns/226371028084787980/models/m-1f464874372849128dd0f0ccaffef562/artifacts"
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.16
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.15.2
+model_id: m-1f464874372849128dd0f0ccaffef562
+model_size_bytes: 50158
+model_uuid: m-1f464874372849128dd0f0ccaffef562
+prompts: null
+run_id: ff8099c2516648bca272bcb7ff2176db
+utc_time_created: '2026-12-03 09:19:48.423566'
